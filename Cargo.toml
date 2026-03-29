@@ -2,7 +2,7 @@
 name = "killchain"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license = "BUSL-1.1"
 repository = "https://github.com/InnerWarden/killchain"
 homepage = "https://innerwarden.com"
 description = "8 attack patterns in 9 bits — kernel-level kill chain detection using syscall bitmasks"
